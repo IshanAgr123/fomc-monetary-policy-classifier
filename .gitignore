@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter / Colab checkpoints & local runs
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model checkpoints, weights, and large artifacts
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.h5
+*.onnx
+*.pkl
+*.joblib
+roberta_seed_*/
+best_fomc_roberta/
+checkpoints/
+runs/
+wandb/
+
+# Data & cache folders
+data/
+raw_data/
+processed_data/
+.cache/
+
+# Environment & OS files
+.env
+.env.*
+venv/
+.venv/
+env/
+.DS_Store
+Thumbs.db
